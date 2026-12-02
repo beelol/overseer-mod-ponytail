@@ -1,0 +1,27 @@
+schema_version = 3
+id = "ponytail"
+name = "Ponytail for Overseer"
+version = "1"
+summary = "Unofficial. Loads the smallest-complete-change coding rules and five on-demand skills from DietrichGebert/ponytail."
+homepage = "https://github.com/DietrichGebert/ponytail"
+
+# Upstream Ponytail's own rules and skills, pinned. Its license travels with them.
+[sources.ponytail]
+github = "DietrichGebert/ponytail"
+commit = "7801d061243d7b753bad0e0b3c057cd250b11755"   # the tag v5.3.3
+track = "tags"
+include = ["LICENSE"]
+
+# Rules about code, not prose, so they take no style slot and apply beside a style mod.
+[[hooks.turn]]
+action = "add_text"
+target = "system"
+source = "ponytail"
+file = ".agents/rules/ponytail.md"
+
+# ponytail-help is never handed to an agent: it documents upstream's own plugin, which this mod does not install.
+[[hooks.before_launch]]
+action = "add_skills"
+source = "ponytail"
+dir = "skills"
+only = ["ponytail", "ponytail-audit", "ponytail-debt", "ponytail-gain", "ponytail-review"]
