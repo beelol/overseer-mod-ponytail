@@ -40,7 +40,7 @@ Licensed under either of:
 * MIT License ([LICENSE-MIT](LICENSE-MIT) or <http://opensource.org/licenses/MIT>)
 * Apache License, Version 2.0 ([LICENSE-APACHE](LICENSE-APACHE) or <http://www.apache.org/licenses/LICENSE-2.0>)
 
-at your option. Copyright (c) 2026 STATION 42 INTERACTIVE LLC.
+at your option.
 
 This repository holds no upstream files. Overseer reads the rules file, the `skills` folder and `LICENSE` from [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) at the commit in `mod.toml`. They are Copyright (c) 2026 DietrichGebert under the MIT License, which is installed with them.
 
